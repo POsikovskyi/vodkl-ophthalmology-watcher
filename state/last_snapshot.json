@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-02T07:31:45",
+  "scan_time": "2026-12-03T09:46:18",
   "speciality_filter": "офтальмолог дитячий",
   "horizon_days": 120,
   "doctors": [
@@ -8,7 +8,7 @@
       "user_ref": "Antonets",
       "speciality": "Лікар офтальмолог дитячий",
       "error": null,
-      "last_published_date": "2027-01-29",
+      "last_published_date": "2027-02-01",
       "free_dates": [],
       "days": {
         "2026-12-04": {
@@ -90,6 +90,10 @@
         "2027-01-29": {
           "status": "FULL",
           "gaps": []
+        },
+        "2027-02-01": {
+          "status": "FULL",
+          "gaps": []
         }
       }
     },
@@ -98,13 +102,9 @@
       "user_ref": "Diachenko",
       "speciality": "Лікар офтальмолог дитячий",
       "error": null,
-      "last_published_date": "2027-01-28",
+      "last_published_date": "2027-02-02",
       "free_dates": [],
       "days": {
-        "2026-12-03": {
-          "status": "FULL",
-          "gaps": []
-        },
         "2026-12-08": {
           "status": "FULL",
           "gaps": []
@@ -180,6 +180,10 @@
         "2027-01-28": {
           "status": "FULL",
           "gaps": []
+        },
+        "2027-02-02": {
+          "status": "FULL",
+          "gaps": []
         }
       }
     },
@@ -188,9 +192,11 @@
       "user_ref": "Makovska",
       "speciality": "Лікар офтальмолог дитячий",
       "error": null,
-      "last_published_date": "2027-01-29",
+      "last_published_date": "2027-02-03",
       "free_dates": [
-        "2027-01-15"
+        "2027-01-15",
+        "2027-02-02",
+        "2027-02-03"
       ],
       "days": {
         "2026-12-08": {
@@ -274,6 +280,26 @@
         "2027-01-29": {
           "status": "FULL",
           "gaps": []
+        },
+        "2027-02-02": {
+          "status": "OPEN_GAP",
+          "gaps": [
+            [
+              "13:55",
+              "14:15",
+              20
+            ]
+          ]
+        },
+        "2027-02-03": {
+          "status": "OPEN_GAP",
+          "gaps": [
+            [
+              "09:20",
+              "09:40",
+              20
+            ]
+          ]
         }
       }
     },
@@ -285,10 +311,6 @@
       "last_published_date": "2026-12-30",
       "free_dates": [],
       "days": {
-        "2026-12-03": {
-          "status": "FULL",
-          "gaps": []
-        },
         "2026-12-04": {
           "status": "FULL",
           "gaps": []
@@ -383,19 +405,9 @@
           "status": "OPEN_GAP",
           "gaps": [
             [
-              "10:20",
-              "10:40",
-              20
-            ],
-            [
               "12:00",
               "12:15",
               15
-            ],
-            [
-              "12:35",
-              "13:15",
-              40
             ]
           ]
         },
