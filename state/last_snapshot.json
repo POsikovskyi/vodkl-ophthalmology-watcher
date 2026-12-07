@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-06T18:30:31",
+  "scan_time": "2026-12-07T01:42:35",
   "speciality_filter": "офтальмолог дитячий",
   "horizon_days": 120,
   "doctors": [
@@ -11,10 +11,6 @@
       "last_published_date": "2027-02-05",
       "free_dates": [],
       "days": {
-        "2026-12-07": {
-          "status": "FULL",
-          "gaps": []
-        },
         "2026-12-11": {
           "status": "FULL",
           "gaps": []
@@ -322,10 +318,6 @@
       "last_published_date": "2026-12-30",
       "free_dates": [],
       "days": {
-        "2026-12-07": {
-          "status": "FULL",
-          "gaps": []
-        },
         "2026-12-09": {
           "status": "FULL",
           "gaps": []
@@ -367,7 +359,6 @@
       "error": null,
       "last_published_date": "2027-01-01",
       "free_dates": [
-        "2026-12-07",
         "2026-12-08",
         "2026-12-11",
         "2026-12-14",
@@ -377,16 +368,6 @@
         "2027-01-01"
       ],
       "days": {
-        "2026-12-07": {
-          "status": "OPEN_GAP",
-          "gaps": [
-            [
-              "12:00",
-              "12:15",
-              15
-            ]
-          ]
-        },
         "2026-12-08": {
           "status": "OPEN_GAP",
           "gaps": [
