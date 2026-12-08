@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-08T01:10:40",
+  "scan_time": "2026-12-08T12:46:16",
   "speciality_filter": "офтальмолог дитячий",
   "horizon_days": 120,
   "doctors": [
@@ -8,7 +8,7 @@
       "user_ref": "Antonets",
       "speciality": "Лікар офтальмолог дитячий",
       "error": null,
-      "last_published_date": "2027-02-05",
+      "last_published_date": "2027-02-08",
       "free_dates": [
         "2027-02-05"
       ],
@@ -102,6 +102,10 @@
               40
             ]
           ]
+        },
+        "2027-02-08": {
+          "status": "FULL",
+          "gaps": []
         }
       }
     },
@@ -110,9 +114,10 @@
       "user_ref": "Diachenko",
       "speciality": "Лікар офтальмолог дитячий",
       "error": null,
-      "last_published_date": "2027-02-04",
+      "last_published_date": "2027-02-08",
       "free_dates": [
-        "2027-02-04"
+        "2027-02-04",
+        "2027-02-08"
       ],
       "days": {
         "2026-12-10": {
@@ -192,6 +197,16 @@
           "gaps": []
         },
         "2027-02-04": {
+          "status": "OPEN_GAP",
+          "gaps": [
+            [
+              "13:55",
+              "14:15",
+              20
+            ]
+          ]
+        },
+        "2027-02-08": {
           "status": "OPEN_GAP",
           "gaps": [
             [
@@ -411,14 +426,9 @@
           "status": "OPEN_GAP",
           "gaps": [
             [
-              "09:20",
-              "09:40",
-              20
-            ],
-            [
               "12:00",
-              "12:35",
-              35
+              "12:15",
+              15
             ]
           ]
         },
