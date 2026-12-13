@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-12T09:07:37",
+  "scan_time": "2026-12-13T01:46:48",
   "speciality_filter": "офтальмолог дитячий",
   "horizon_days": 120,
   "doctors": [
@@ -208,7 +208,7 @@
       "user_ref": "Makovska",
       "speciality": "Лікар офтальмолог дитячий",
       "error": null,
-      "last_published_date": "2027-02-10",
+      "last_published_date": "2027-02-12",
       "free_dates": [
         "2027-01-15",
         "2027-02-10"
@@ -313,6 +313,10 @@
               20
             ]
           ]
+        },
+        "2027-02-12": {
+          "status": "FULL",
+          "gaps": []
         }
       }
     },
