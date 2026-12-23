@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-23T00:08:12",
+  "scan_time": "2026-12-23T08:15:29",
   "speciality_filter": "офтальмолог дитячий",
   "horizon_days": 120,
   "doctors": [
@@ -114,7 +114,7 @@
       "user_ref": "Diachenko",
       "speciality": "Лікар офтальмолог дитячий",
       "error": null,
-      "last_published_date": "2027-02-18",
+      "last_published_date": "2027-02-23",
       "free_dates": [
         "2027-02-16"
       ],
@@ -203,6 +203,10 @@
           ]
         },
         "2027-02-18": {
+          "status": "FULL",
+          "gaps": []
+        },
+        "2027-02-23": {
           "status": "FULL",
           "gaps": []
         }
