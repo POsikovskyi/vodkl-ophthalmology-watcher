@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-29T14:28:48",
+  "scan_time": "2026-12-29T22:00:29",
   "speciality_filter": "офтальмолог дитячий",
   "horizon_days": 120,
   "doctors": [
@@ -226,10 +226,6 @@
         "2027-01-15"
       ],
       "days": {
-        "2026-12-30": {
-          "status": "FULL",
-          "gaps": []
-        },
         "2027-01-05": {
           "status": "FULL",
           "gaps": []
@@ -327,14 +323,9 @@
       "user_ref": "RaychibaK",
       "speciality": "Лікар офтальмолог дитячий",
       "error": null,
-      "last_published_date": "2026-12-30",
+      "last_published_date": null,
       "free_dates": [],
-      "days": {
-        "2026-12-30": {
-          "status": "FULL",
-          "gaps": []
-        }
-      }
+      "days": {}
     },
     {
       "name": "Романішина Дарʼя Миколаївна",
